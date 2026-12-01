@@ -1,5 +1,27 @@
 # BBGM real draft classes (2027–2030)
 
+## ⬇️ Download
+**[Download all four classes (zip)](https://github.com/AarivG/bbgm-draft-classes/raw/main/downloads/bbgm-draft-classes-2027-2030.zip)**: one click, then unzip.
+
+Or grab one year (open the link, then click the **Download raw file** button, top right of the file view):
+[2027](https://github.com/AarivG/bbgm-draft-classes/blob/main/downloads/draft-class-2027.json) ·
+[2028](https://github.com/AarivG/bbgm-draft-classes/blob/main/downloads/draft-class-2028.json) ·
+[2029](https://github.com/AarivG/bbgm-draft-classes/blob/main/downloads/draft-class-2029.json) ·
+[2030](https://github.com/AarivG/bbgm-draft-classes/blob/main/downloads/draft-class-2030.json)
+
+**Add a class to a league you're already playing** (works with tonga43's daily roster, the official Real Players league, anything):
+1. In your league, open **Players › Draft Scouting**.
+2. Click **Customize** next to the year, then upload that year's `draft-class-YYYY.json`.
+3. Repeat for each year you want.
+
+Uploading replaces every prospect in that year's class. If the file has fewer than 70 players (2028–2030 have
+50–53), BBGM tops the class up with random players. A class can only be replaced before that year's draft;
+if 2030 isn't on the Draft Scouting page yet, upload it after your league rolls into the next season.
+
+Files are rebuilt every Monday from the ranking lists in `data/`.
+
+---
+
 Builds Basketball GM draft prospects for future NBA drafts from public rankings, calibrated on BBGM's own
 prospect-value curve, and layers them onto any league file — including live-updated rosters.
 
