@@ -1,0 +1,5 @@
+__pycache__/
+cmp/
+base.json.gz
+# merged league files are built from tonga43's unlicensed roster: build locally / as a CI artifact, don't commit
+out/merged/

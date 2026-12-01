@@ -1,0 +1,51 @@
+class_rank,name,draft_year,pos,height_in,weight,born_year,school,sources,order_score,rank_estimated
+1,JJ Crawford,2030,SG,77,,2011,"Rainier Beach (Seattle, WA)",ngs_hs2029#1,1.0,0
+2,RJ Evans,2030,SG,79,,2011,"SLAM (Tampa, FL)",ngs_hs2029#2,2.5,0
+3,David Johnson,2030,SF,79,,2011,"SPIRE Academy (Rochester, NY)",ngs_hs2029#3,4.0,0
+4,Draydne McDaniel,2030,PF,79,,2011,"Prolific Prep (Boca Raton, FL)",ngs_hs2029#4,5.5,0
+5,Tristan Edwards,2030,SF,80,,2011,"Huntington Prep (Huntington, WV)",ngs_hs2029#5,7.0,0
+6,Austin Leonard,2030,SG,78,,2011,"Grayson (Grayson, GA)",ngs_hs2029#6,8.5,0
+7,Grant Duggins,2030,C,82,,2011,"Greensboro Day School (Greensboro, NC)",ngs_hs2029#7,10.0,0
+8,Majok Ater,2030,C,82,,2011,"The Principia School (St. Louis, MO)",ngs_hs2029#8,11.5,0
+9,Will Conroy Jr.,2030,PG,72,,2011,"Village Christian (Sun Valley, CA)",ngs_hs2029#9,13.0,0
+10,Flory Kuminga,2030,SF,78,,2011,"The Patrick School (Elizabeth, NJ)",ngs_hs2029#10,14.5,0
+11,AJ Scott,2030,SG,81,,2011,"New Bern (New Bern, NC)",ngs_hs2029#11,16.0,0
+12,Cadien Hudson,2030,SF,78,,2011,"Wheeler (Marietta, GA)",ngs_hs2029#12,17.5,0
+13,King Bacot,2030,PG,77,,2011,"Petersburg (Petersburg, VA)",ngs_hs2029#13,19.0,0
+14,Cayden Gaskins,2030,PF,79,,2011,"Columbus (Miami, FL)",ngs_hs2029#14,20.5,0
+15,Jordan McDaniel,2030,PG,70,,2011,"Roseville (Roseville, MI)",ngs_hs2029#15,22.0,0
+16,London Jackson,2030,SF,79,,2011,"Harlan (San Antonio, TX)",ngs_hs2029#16,23.5,0
+17,Braylen Alexander,2030,SG,76,,2011,"Glenwood (Phenix City, AL)",ngs_hs2029#17,25.0,0
+18,Phillip Reed Jr.,2030,SG,75,,2011,"Palisades (Palisades, CA)",ngs_hs2029#18,26.5,0
+19,Felix Okam,2030,PF,80,,2011,"Grand Prairie (Grand Prairie, TX)",ngs_hs2029#19,28.0,0
+20,MJ Postell,2030,SG,76,,2011,"Saint Benedict's Prep (Newark, NJ)",ngs_hs2029#20,29.5,0
+21,Damari Smith,2030,PG,72,,2011,"St. Christopher's (Richmond, VA)",ngs_hs2029#21,31.0,0
+22,Quali Giran,2030,PG,71,,2011,"Millikan (Long Beach, CA)",ngs_hs2029#22,32.5,0
+23,Logan Szpak,2030,SF,78,,2011,"Iowa United Prep (Des Moines, IA)",ngs_hs2029#23,34.0,0
+24,Zaire Colbert,2030,PG,72,,2011,"Victory Rock Prep (Fort Walton Beach, FL)",ngs_hs2029#24,35.5,0
+25,Alex Alexander,2030,PF,81,,2011,"Gillion Basketball Academy (Mesquite, TX)",ngs_hs2029#25,37.0,0
+26,Aaron Parker,2030,PF,79,,2011,"Southeast Raleigh (Raleigh, NC)",ngs_hs2029#26,38.5,0
+27,Will Phillips,2030,SF,78,,2011,"Sacramento High (Sacramento, CA)",ngs_hs2029#27,40.0,0
+28,Chudier Diew Yak,2030,PF,80,,2011,"North Broward Prep (Coconut Creek, FL)",ngs_hs2029#28,41.5,0
+29,Mason Grivna,2030,PF,81,,2011,"Ballard (Louisville, KY)",ngs_hs2029#29,43.0,0
+30,Roman Henry,2030,SG,76,,2011,"Iowa United Prep (Norwalk, IA)",ngs_hs2029#30,44.5,0
+31,Marquice Pless,2030,SG,76,,2011,"Bella Vista Prep (Phoenix, AZ)",ngs_hs2029#31,46.0,0
+32,Jeremiah Triplin,2030,C,81,,2011,"James Island (Charleston, SC)",ngs_hs2029#32,47.5,0
+33,Ahmir Brown,2030,SF,78,,2011,"Father Judge (Philadelphia, PA)",ngs_hs2029#33,49.0,0
+34,Bronx Ganaway,2030,PF,80,,2011,"Father Tolton Catholic (Boonville, MO)",ngs_hs2029#34,50.5,0
+35,Jalil Hill,2030,C,82,,2011,"Fleming Island (Orange Park, FL)",ngs_hs2029#35,52.0,0
+36,Josiah Brooks,2030,PG,73,,2011,"SLAM (Miami, FL)",ngs_hs2029#36,53.5,0
+37,Terrance Johnson,2030,PG,75,,2011,"Plano (Plano, TX)",ngs_hs2029#37,55.0,0
+38,Braeden Greenup,2030,SG,75,,2011,"North Raleigh Christian (Sanford, NC)",ngs_hs2029#38,56.5,0
+39,Kaedyn Cole,2030,SF,79,,2011,"Grace Christian (Raleigh, NC)",ngs_hs2029#39,58.0,0
+40,Dominic Mauro,2030,PG,73,,2011,"College Achieve (Asbury Park, NJ)",ngs_hs2029#40,59.5,0
+41,Graydn West,2030,SF,76,,2011,"GRACE Christian (Raleigh, NC)",ngs_hs2029#41,61.0,0
+42,Jacody Terry,2030,SF,77,,2011,"South Gwinnett (Snellville, GA)",ngs_hs2029#42,62.5,0
+43,Kaden Gomez,2030,SG,75,,2011,"Kennedy (Cedar Rapids, IA)",ngs_hs2029#43,64.0,0
+44,Kiir Nang,2030,PF,79,,2011,"Anthem Prep (South Jordan, UT)",ngs_hs2029#44,65.5,0
+45,Alvin Pettway Jr.,2030,PF,79,,2011,"McEachern (Powder Springs, GA)",ngs_hs2029#45,67.0,0
+46,Alexander Weaver,2030,PG,72,,2011,"Windsor (Tilton, MA)",ngs_hs2029#46,68.5,0
+47,Codey Bush,2030,SG,74,,2011,"Summit Academy (Zeeland, MI)",ngs_hs2029#47,70.0,0
+48,Asaad McLean,2030,G,73,,2011,"North Star Academy (Newark, NJ)",ngs_hs2029#48,71.5,0
+49,Trace Adcock,2030,SG,76,,2011,"Rabun (Tiger, GA)",ngs_hs2029#49,73.0,0
+50,Xavier Beavers,2030,PG,74,,2011,"Clay-Chalkville (Pinson, AL)",ngs_hs2029#50,74.5,0

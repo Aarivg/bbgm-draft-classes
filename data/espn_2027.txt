@@ -1,0 +1,100 @@
+Tyran Stokes|SF|Kansas|80|19.1
+Stefan Joksimovic|PG|Baskonia|80|18.0
+Bruce Branch III|SG|BYU|79|18.0
+Jordan Smith Jr.|SG|Arkansas|74|19.1
+Caleb Holt|SG|Arizona|77|18.9
+Quentin Coleman|SG|Illinois|76|18.3
+Motiejus Krivas|C|Arizona|86|21.9
+Braylon Mullins|SG|UConn|78|20.5
+Thomas Haugh|SF|Florida|81|23.3
+Patrick Ngongba II|C|Duke|83|20.7
+Ivan Kharchenkov|SF|Arizona|79|20.1
+Obinna Ekezie Jr.|C|Louisville|83|18.5
+Austin Goosby|SG|Texas|77|19.0
+Malachi Moreno|C|Kentucky|84|20.0
+JJ Andrews|SG|Arkansas|78|18.7
+Anthony Thompson|SF|Ohio State|81|18.2
+Sayon Keita|C|North Carolina|83|18.7
+Dame Sarr|SG|Duke|80|20.4
+Amari Allen|SF|Alabama|78|20.8
+Alijah Arenas|SG|USC|79|19.6
+Jason Crowe Jr.|SG|Missouri|76|18.3
+Alex Condon|PF|Florida|83|22.3
+Caleb Gaskins|PF|Miami|80|18.2
+Brandon McCoy|SG|Michigan|76|19.0
+Miikka Muurinen|PF|Arkansas|84|19.7
+Colben Landrew|SG|UConn||18.7
+Christian Collins|SF|USC||19.1
+Hugo Yimga-Moukouri|SF|Nanterre||18.3
+Luigi Suigo|C|Villanova||19.8
+Tyler Tanner|PG|Vanderbilt||20.8
+Cameron Williams|PF|Duke||19.0
+David Mirkovic|PF|Illinois||20.8
+Abdou Toure|SG|Arkansas||19.2
+Miles Sadler|PG|West Virginia||19.3
+Dash Daniels|PG|South East Melbourne||18.9
+Billy Richmond III|SG|Arkansas||20.6
+Baba Oladotun|SG|Maryland||17.9
+Matt Able|SG|North Carolina||20.3
+Trey McKenney|SG|Michigan||20.2
+Najai Hines|C|UConn||19.6
+Milan Momcilovic|PF|Kentucky||22.1
+Juke Harris|SG|Tennessee||21.3
+Jeremy Fears Jr.|PG|Michigan State||21.5
+Tounde Yessoufou|SF|St. John's||20.5
+Davis Fogle|SG|Gonzaga||20.4
+Cheickh Niang|SG|Trento||18.1
+Rueben Chinyelu|C|Florida||23.1
+Shelton Henderson|SG|Miami||20.0
+Amare Bynum|PF|Ohio State||19.8
+Nik Khamenia|SF|UConn||19.9
+Miles Byrd|SG|Providence||22.3
+Joseph Tugler|PF|Houston||21.8
+Moustapha Thiam|C|Michigan||20.7
+Eric Reibe|PF|USC||20.4
+Cameron Houindo|PF|Cedevita Olimpija||18.8
+Michael Ruzic|PF|LSU||20.1
+Stefan Vaaks|SG|Illinois||21.5
+Pryce Sandfort|SG|Nebraska||21.8
+Andrej Stojakovic|SG|Illinois||22.2
+Paul McNeil Jr.|SG|NC State||20.5
+David Punch|F|Texas||20.3
+Matas Vokietaitis|C|Texas||22.0
+Johann Grunloh|C|Virginia||21.2
+Cayden Boozer|PG|Duke||19.3
+Flory Bidunga|C|Louisville||21.5
+John Blackwell|SG|Duke||21.9
+Neo Avdalas|SF|North Carolina||20.7
+Daniel Jacobsen|C|Purdue||20.5
+Massamba Diop|C|Gonzaga||21.8
+Jacob Cofie|PF|USC||20.7
+Xavier Edmonds|PF|TCU||22.5
+Nolan Winter|PF|Wisconsin||22.0
+Jaden Toombs|C|SMU||19.4
+Sam Lewis|SG|Virginia||21.8
+Collin Chandler|SG|BYU||22.7
+Jayden Ross|SG|UConn||22.3
+Dillan Shaw|SG|Arizona State||20.6
+Bryson Tiller|PF|Missouri||21.0
+KJ Lewis|SG|USC||22.3
+Tomislav Ivisic|C|Illinois||23.2
+Zvonimir Ivisic|C|Illinois||23.2
+Pharrel Payne|C|Maryland||22.2
+Tre Singleton|SF|Iowa State||20.0
+Jalen Haralson|SF|Tennessee||19.5
+Elliot Cadeau|PG|Michigan||22.2
+Tahaad Pettiford|PG|Auburn||21.3
+Amani Hansberry|PF|Virginia Tech||22.1
+Robert Wright III|PG|BYU||21.0
+Nigel James Jr.|PG|Marquette||20.8
+Kanon Catchings|SF|Georgia||21.2
+Kayden Mingo|PG|Baylor||19.7
+Braden Huff|PF|Gonzaga||23.2
+Mouhamed Faye|PF|Paris Basket||21.7
+Pavle Backo|C|OKK Beograd||19.3
+Marc-Owen Fodzo Dada|PG|ASVEL||20.0
+JT Toppin|PF|Texas Tech||21.4
+Aiden Tobiason|SG|Syracuse||20.5
+Mason Falslev|G|Utah State||25.0
+Kwame Evans Jr.|PF|Villanova||22.3
+Paulius Murauskas|PF|Arizona State||22.7

@@ -1,0 +1,54 @@
+class_rank,name,draft_year,pos,height_in,weight,born_year,school,sources,order_score,rank_estimated
+1,Beckham Black,2028,PG,75,190,2009,"Southeastern Prep (Orlando, FL)",247_hs2027#1,1.0,0
+2,Marcus Spears Jr.,2028,PF,82,210,2009,Texas,tankathon_2028_watch,1,1
+3,CJ Rosser,2028,PF,82,200,2009,"Southeastern Prep (Orlando, FL)",247_hs2027#2,2.5,0
+4,DeMarcus Henry,2028,SF,79,190,2009,"Compass Prep (Chandler, AZ)",247_hs2027#3,4.0,0
+5,Cayden Daughtry,2028,PG,72,165,2009,"Calvary Christian Academy (Fort Lauderdale, FL)",247_hs2027#4,5.5,0
+6,AJ Williams,2028,SF,79,220,2009,"Eagle's Landing Christian Academy (McDonough, GA)",247_hs2027#5,7.0,0
+7,Adan Diggs,2028,G,76,180,2009,"Millennium (Goodyear, AZ)",247_hs2027#6,8.5,0
+8,Lewis Uvwo,2028,C,83,225,2009,"Prolific Prep (Fort Lauderdale, FL)",247_hs2027#7,10.0,0
+9,Asa Montgomery,2028,SF,79,215,2009,"Hillgrove (Powder Springs, GA)",247_hs2027#8,11.5,0
+10,Joaquim Boumtje-Boumtje,2028,C,83,225,2009,Duke,tankathon_2028_watch,12,1
+11,Reese Alston,2028,PG,74,175,2009,"Houston Second Baptist (Houston, TX)",247_hs2027#9,13.0,0
+12,NaVorro Bowman Jr.,2028,G,75,185,2009,"Notre Dame (Sherman Oaks, CA)",247_hs2027#10,14.5,0
+13,Nikola Kusturica,2028,GF,80,180,2009,UCLA,tankathon_2028_watch,15,1
+14,Jordan Page,2028,SF,77,210,2009,"IMG Academy (Bradenton, FL)",247_hs2027#11,16.0,0
+15,Nasir Anderson,2028,PG,75,215,2009,"Prolific Prep (Fort Lauderdale, FL)",247_hs2027#12,17.5,0
+16,Darius Wabbington,2028,C,83,255,2009,"Sunnyslope (Phoenix, AZ)",247_hs2027#13,19.0,0
+17,King Gibson,2028,G,76,185,2009,"SPIRE Academy (Geneva, OH)",247_hs2027#14,20.5,0
+18,Moussa Kamissoko,2028,SF,79,180,2009,"SPIRE Academy (Geneva, OH)",247_hs2027#15,22.0,0
+19,Kager Knueppel,2028,PF,81,215,2009,"Wisconsin Lutheran (Milwaukee, WI)",247_hs2027#16,23.5,0
+20,Cherif Millogo,2028,C,88,250,2009,"St. Francis (La Canada Flintridge, CA)",247_hs2027#17,25.0,0
+21,Jalen Davis,2028,G,76,175,2009,"Bremerton (Bremerton, WA)",247_hs2027#18,26.5,0
+22,Zion Green,2028,PF,81,190,2009,"Compass Prep (Chandler, AZ)",247_hs2027#19,28.0,0
+23,Xavier Young,2028,C,82,250,2009,"Faith Family Academy of Oak Cliff (Dallas, TX)",247_hs2027#20,29.5,0
+24,Dooney Johnson,2028,G,77,185,2009,"East River (Orlando, FL)",247_hs2027#21,31.0,0
+25,Malachi Jordan,2028,SF,79,225,2009,"Prolific Prep (Fort Lauderdale, FL)",247_hs2027#22,32.5,0
+26,Isaiah Hill,2028,C,84,220,2009,"Pike (Indianapolis, IN)",247_hs2027#23,34.0,0
+27,Antonio Pemberton,2028,PG,73,165,2009,"Masters Academy International (Stow, MA)",247_hs2027#24,35.5,0
+28,Paul Osaruyi,2028,C,82,225,2009,"Bella Vista Prep (Scottsdale, AZ)",247_hs2027#25,37.0,0
+29,Chase Lumpkin,2028,G,75,190,2009,"McEachern (Powder Springs, GA)",247_hs2027#26,38.5,0
+30,Ryan Hampton,2028,SF,78,190,2009,"Rockwall-Heath (Rockwall, TX)",247_hs2027#27,40.0,0
+31,Dawson Battie,2028,PF,80,230,2009,"St. Mark's (Dallas, TX)",247_hs2027#28,41.5,0
+32,Ahmad Hudson,2028,PF,78,239,2009,"Ruston (Ruston, LA)",247_hs2027#29,43.0,0
+33,Chase Branham,2028,G,76,185,2009,"La Lumiere School (La Porte, IN)",247_hs2027#30,44.5,0
+34,Devin Cleveland,2028,G,75,165,2009,"La Lumiere School (La Porte, IN)",247_hs2027#31,46.0,0
+35,Micah Gordon,2028,PG,70,180,2009,"SPIRE Academy (Geneva, OH)",247_hs2027#32,47.5,0
+36,Scottie Adkinson,2028,G,74,190,2009,"Webster Groves (St. Louis, MO)",247_hs2027#33,49.0,0
+37,Ahmed Nur,2028,PF,81,190,2009,"Bella Vista Prep (Scottsdale, AZ)",247_hs2027#34,50.5,0
+38,Kevin Savage,2028,PG,71,165,2009,"Wheeler (Marietta, GA)",247_hs2027#35,52.0,0
+39,Dylan Jones,2028,SF,78,210,2009,"Bartlett (Bartlett, TN)",247_hs2027#36,53.5,0
+40,Kamsi Awaka,2028,C,82,250,2009,"Blair Academy (Blairstown, NJ)",247_hs2027#37,55.0,0
+41,Oneal Delancy,2028,G,74,165,2009,"Montverde Academy (Montverde, FL)",247_hs2027#38,56.5,0
+42,Jarvis Hayes Jr.,2028,SG,77,175,2009,"Woodward Academy (Atlanta, GA)",247_hs2027#39,58.0,0
+43,Jakyi Miles,2028,G,76,175,2009,"Compass Prep (Chandler, AZ)",247_hs2027#40,59.5,0
+44,Darrell Davis,2028,PG,73,160,2009,"SPIRE Academy (Geneva, OH)",247_hs2027#41,61.0,0
+45,J'Lon Lyons,2028,PG,74,174,2009,"Clinton Grace Christian (Clinton, MD)",247_hs2027#42,62.5,0
+46,Josh Leonard,2028,PF,78,205,2009,"Wilson (Florence, SC)",247_hs2027#43,64.0,0
+47,Tyrone Jamison Jr.,2028,PG,73,165,2009,"Calvary Baptist Academy (Shreveport, LA)",247_hs2027#44,65.5,0
+48,Josiah Harrington,2028,SF,78,190,2009,"North Scott (Eldridge, IA)",247_hs2027#45,67.0,0
+49,Jaxson Davis,2028,PG,72,180,2009,"Monarch Academy (Kansas City, KS)",247_hs2027#46,68.5,0
+50,RJ Moore,2028,SF,78,190,2009,"Ambassador Christian (Huntersville, NC)",247_hs2027#47,70.0,0
+51,King Rachal,2028,SF,81,185,2009,"Notre Dame (Sherman Oaks, CA)",247_hs2027#48,71.5,0
+52,Howard Williams,2028,PF,79,215,2009,"Dynamic Prep (Dallas, TX)",247_hs2027#49,73.0,0
+53,Gene Roebuck,2028,SF,76,215,2009,"La Mirada (La Mirada, CA)",247_hs2027#50,74.5,0

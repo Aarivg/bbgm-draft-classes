@@ -1,0 +1,76 @@
+1|Tyran Stokes|SF|Kansas|6'8"|230|Freshman
+2|Quentin Coleman|SG/PG|Illinois|6'4"|180|Freshman
+3|Caleb Holt|SG|Arizona|6'5"|215|Freshman
+4|Jordan Smith Jr.|SG/PG|Arkansas|6'2"|210|Freshman
+5|Stefan Joksimović|PG/SG|Baskonia|6'8"|187|International
+6|Bruce Branch III|SF|BYU|6'8"|190|Freshman
+7|Ivan Kharchenkov|SF|Arizona|6'7"|230|Sophomore
+8|Amari Allen|SF|Alabama|6'6.5"|215|Sophomore
+9|Motiejus Krivas|C|Arizona|7'2"|265|Senior
+10|Patrick Ngongba II|C|Duke|6'11"|250|Junior
+11|Alijah Arenas|SG|USC|6'7"|197|Sophomore
+12|Colben Landrew|SF|UConn|6'6"|236|Freshman
+13|Luigi Suigo|C|Villanova|7'4"|289|Freshman
+14|Thomas Haugh|PF|Florida|6'9"|215|Senior
+15|Jason Crowe Jr.|PG|Missouri|6'4"|190|Freshman
+16|Cameron Williams|PF|Duke|7'0"|215|Freshman
+17|Braylon Mullins|SG|UConn|6'6"|198|Sophomore
+18|Hugo Yimga-Moukouri|SF|Nanterre 92|6'9"|230|International
+19|Tounde Yessoufou|SG/SF|St. John's|6'5.5"|220|Sophomore
+20|Davis Fogle|SG|Gonzaga|6'7"|205|Sophomore
+21|Tyler Tanner|PG|Vanderbilt|6'0"|181|Junior
+22|Malachi Moreno|C|Kentucky|7'0.5"|243|Sophomore
+23|Michael Ruzic|PF/C|LSU|7'0.25"|240|Freshman
+24|Anthony Thompson|SF|Ohio State|6'9"|215|Freshman
+25|Obinna Ekezie Jr.|C|Louisville|7'2"|245|Freshman
+26|Dylan Mingo|PG|Baylor|6'5"|185|Freshman
+27|Andrej Stojakovic|SG|Illinois|6'6.75"|205|Senior
+28|Austin Goosby|SG|Texas|6'5"|205|Freshman
+29|Billy Richmond III|SG/SF|Arkansas|6'7"|205|Junior
+30|David Mirkovic|PF|Illinois|6'9"|250|Sophomore
+31|Shelton Henderson|SF|Miami|6'6"|239|Sophomore
+32|Miikka Muurinen|PF|Arkansas|6'11"|200|Freshman
+33|Christian Collins|SF/PF|USC|6'9"|200|Freshman
+34|Trey McKenney|SG|Michigan|6'4"|220|Sophomore
+35|JJ Andrews|SF|Arkansas|6'6"|235|Freshman
+36|Alex Condon|PF/C|Florida|7'0.5"|236|Senior
+37|Dash Daniels|SG|SE Melbourne|6'6"|199|International
+38|Jeremy Fears Jr.|PG|Michigan State|6'1.25"|190|Junior
+39|Dame Sarr|SG/SF|Duke|6'8"|200|Sophomore
+40|Baba Oladotun|SF/PF|Maryland|6'10"|205|Freshman
+41|Juke Harris|SG|Tennessee|6'7"|205|Junior
+42|Sayon Keita|C|North Carolina|7'1"|205|Freshman
+43|Stefan Vaaks|SG|Illinois|6'7"|215|Sophomore
+44|Milan Momcilovic|SF/PF|Kentucky|6'9.25"|220|Senior
+45|Matt Able|SG/SF|North Carolina|6'5"|200|Sophomore
+46|Rueben Chinyelu|C|Florida|6'10.5"|265|Senior
+47|Klark Riethauser|SG|Élan Chalon|6'8"|200|International
+48|Pryce Sandfort|SF|Nebraska|6'7"|218|Senior
+49|Matas Vokietaitis|C|Texas|7'0"|255|Junior
+50|Cameron Houindo|PF|Cedevita Olimpija|6'9"|240|International
+51|JoJo Tugler|PF|Houston|6'8"|230|Senior
+52|Flory Bidunga|C|Louisville|6'9"|235|Junior
+53|Nik Khamenia|SF|UConn|6'8"|220|Sophomore
+54|Moustapha Thiam|C|Michigan|7'2"|250|Junior
+55|Daniel Jacobsen|C|Purdue|7'4"|250|Junior
+56|Neoklis Avdalas|SG/SF|North Carolina|6'8.75"|220|Sophomore
+57|Cayden Boozer|PG|Duke|6'4"|195|Sophomore
+58|Paul McNeil Jr.|SG|NC State|6'6"|190|Junior
+59|Miles Byrd|SG|Providence|6'6"|200|Senior
+60|Tomislav Ivisic|C|Illinois|7'1"|270|Senior
+61|JT Toppin|PF|Texas Tech|6'9"|230|Senior
+62|Coen Carr|SF/PF|Michigan State|6'6"|230|Senior
+63|Ian Jackson|SG|St. John's|6'5"|200|Junior
+64|Johann Grünloh|C|Virginia|7'0"|238|Sophomore
+65|Zvonimir Ivisic|C|Illinois|7'2"|250|Senior
+66|Karter Knox|SF|Louisville|6'6.25"|220|Junior
+67|Elliot Cadeau|PG|Michigan|6'1"|180|Senior
+68|Xavier Booker|PF|UCLA|6'11"|245|Senior
+69|Magoon Gwath|C|DePaul|7'0"|221|Junior
+70|KJ Lewis|SG|USC|6'4"|210|Senior
+71|Mackenzie Mgbako|SF|Texas A&M|6'8.75"|220|Senior
+72|Pavle Backo|C|Mega Basket|6'11"|262|International
+73|Tahaad Pettiford|PG|Auburn|6'1.5"|180|Junior
+74|Kanaan Carlyle|PG/SG|Florida Atlantic|6'3"|182|Senior
+75|Mouhamed Faye|C|Paris Basketball|6'10"|220|International
+76|Kwame Evans Jr.|PF|Villanova|6'10"|220|Senior

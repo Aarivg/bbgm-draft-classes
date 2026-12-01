@@ -1,0 +1,3015 @@
+{
+ "version": 67,
+ "players": [
+  {
+   "name": "Tyran Stokes",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 80,
+   "weight": 230,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Kansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 44,
+     "spd": 68,
+     "jmp": 63,
+     "endu": 27,
+     "ins": 37,
+     "dnk": 47,
+     "ft": 48,
+     "fg": 46,
+     "tp": 52,
+     "oiq": 37,
+     "diq": 39,
+     "drb": 60,
+     "pss": 51,
+     "reb": 53
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Stefan Joksimović",
+   "tid": -2,
+   "pos": "G",
+   "hgt": 80,
+   "weight": 187,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Baskonia",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 42,
+     "spd": 74,
+     "jmp": 69,
+     "endu": 29,
+     "ins": 34,
+     "dnk": 31,
+     "ft": 51,
+     "fg": 51,
+     "tp": 49,
+     "oiq": 25,
+     "diq": 29,
+     "drb": 52,
+     "pss": 57,
+     "reb": 42
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Jordan Smith Jr.",
+   "tid": -2,
+   "pos": "G",
+   "hgt": 74,
+   "weight": 210,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Arkansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 30,
+     "stre": 43,
+     "spd": 67,
+     "jmp": 69,
+     "endu": 28,
+     "ins": 33,
+     "dnk": 34,
+     "ft": 59,
+     "fg": 50,
+     "tp": 49,
+     "oiq": 39,
+     "diq": 28,
+     "drb": 74,
+     "pss": 78,
+     "reb": 50
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Caleb Holt",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 77,
+   "weight": 215,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Arizona",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 48,
+     "spd": 61,
+     "jmp": 64,
+     "endu": 24,
+     "ins": 40,
+     "dnk": 53,
+     "ft": 51,
+     "fg": 47,
+     "tp": 52,
+     "oiq": 38,
+     "diq": 33,
+     "drb": 57,
+     "pss": 46,
+     "reb": 51
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Quentin Coleman",
+   "tid": -2,
+   "pos": "G",
+   "hgt": 76,
+   "weight": 180,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Illinois",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 37,
+     "stre": 36,
+     "spd": 60,
+     "jmp": 59,
+     "endu": 23,
+     "ins": 36,
+     "dnk": 29,
+     "ft": 54,
+     "fg": 53,
+     "tp": 56,
+     "oiq": 30,
+     "diq": 35,
+     "drb": 67,
+     "pss": 69,
+     "reb": 45
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Bruce Branch III",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 80,
+   "weight": 190,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "BYU",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 47,
+     "spd": 73,
+     "jmp": 61,
+     "endu": 26,
+     "ins": 33,
+     "dnk": 49,
+     "ft": 49,
+     "fg": 47,
+     "tp": 46,
+     "oiq": 24,
+     "diq": 23,
+     "drb": 51,
+     "pss": 39,
+     "reb": 39
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Motiejus Krivas",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 86,
+   "weight": 265,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Arizona",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 74,
+     "stre": 50,
+     "spd": 48,
+     "jmp": 44,
+     "endu": 26,
+     "ins": 58,
+     "dnk": 54,
+     "ft": 32,
+     "fg": 35,
+     "tp": 35,
+     "oiq": 35,
+     "diq": 40,
+     "drb": 54,
+     "pss": 53,
+     "reb": 70
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Ivan Kharchenkov",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 79,
+   "weight": 230,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Arizona",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 45,
+     "spd": 70,
+     "jmp": 66,
+     "endu": 28,
+     "ins": 31,
+     "dnk": 52,
+     "ft": 48,
+     "fg": 49,
+     "tp": 51,
+     "oiq": 28,
+     "diq": 30,
+     "drb": 55,
+     "pss": 46,
+     "reb": 50
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Patrick Ngongba II",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 83,
+   "weight": 250,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Duke",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 63,
+     "stre": 47,
+     "spd": 49,
+     "jmp": 43,
+     "endu": 27,
+     "ins": 51,
+     "dnk": 43,
+     "ft": 44,
+     "fg": 44,
+     "tp": 46,
+     "oiq": 33,
+     "diq": 39,
+     "drb": 53,
+     "pss": 51,
+     "reb": 65
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Thomas Haugh",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 215,
+   "born": {
+    "year": 2004,
+    "loc": ""
+   },
+   "college": "Florida",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 61,
+     "spd": 56,
+     "jmp": 56,
+     "endu": 31,
+     "ins": 58,
+     "dnk": 55,
+     "ft": 41,
+     "fg": 42,
+     "tp": 42,
+     "oiq": 36,
+     "diq": 41,
+     "drb": 48,
+     "pss": 47,
+     "reb": 66
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Braylon Mullins",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 78,
+   "weight": 198,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "UConn",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 49,
+     "spd": 72,
+     "jmp": 67,
+     "endu": 25,
+     "ins": 34,
+     "dnk": 55,
+     "ft": 55,
+     "fg": 50,
+     "tp": 46,
+     "oiq": 34,
+     "diq": 32,
+     "drb": 54,
+     "pss": 43,
+     "reb": 49
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Amari Allen",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 78,
+   "weight": 215,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Alabama",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 39,
+     "spd": 57,
+     "jmp": 56,
+     "endu": 26,
+     "ins": 47,
+     "dnk": 51,
+     "ft": 49,
+     "fg": 50,
+     "tp": 51,
+     "oiq": 36,
+     "diq": 39,
+     "drb": 60,
+     "pss": 54,
+     "reb": 57
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Alijah Arenas",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 79,
+   "weight": 197,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "USC",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 39,
+     "spd": 62,
+     "jmp": 52,
+     "endu": 29,
+     "ins": 40,
+     "dnk": 45,
+     "ft": 45,
+     "fg": 46,
+     "tp": 43,
+     "oiq": 36,
+     "diq": 31,
+     "drb": 54,
+     "pss": 47,
+     "reb": 47
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Malachi Moreno",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 84,
+   "weight": 243,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Kentucky",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 47,
+     "spd": 40,
+     "jmp": 41,
+     "endu": 24,
+     "ins": 58,
+     "dnk": 41,
+     "ft": 31,
+     "fg": 37,
+     "tp": 33,
+     "oiq": 34,
+     "diq": 41,
+     "drb": 45,
+     "pss": 47,
+     "reb": 63
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Jason Crowe Jr.",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 76,
+   "weight": 190,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Missouri",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 37,
+     "stre": 34,
+     "spd": 61,
+     "jmp": 65,
+     "endu": 22,
+     "ins": 31,
+     "dnk": 26,
+     "ft": 48,
+     "fg": 40,
+     "tp": 43,
+     "oiq": 28,
+     "diq": 32,
+     "drb": 63,
+     "pss": 63,
+     "reb": 38
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Obinna Ekezie Jr.",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 86,
+   "weight": 245,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Louisville",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 74,
+     "stre": 53,
+     "spd": 39,
+     "jmp": 45,
+     "endu": 19,
+     "ins": 50,
+     "dnk": 43,
+     "ft": 30,
+     "fg": 30,
+     "tp": 29,
+     "oiq": 27,
+     "diq": 33,
+     "drb": 44,
+     "pss": 45,
+     "reb": 58
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Colben Landrew",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 78,
+   "weight": 236,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "UConn",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 44,
+     "spd": 69,
+     "jmp": 63,
+     "endu": 28,
+     "ins": 37,
+     "dnk": 48,
+     "ft": 37,
+     "fg": 50,
+     "tp": 40,
+     "oiq": 21,
+     "diq": 31,
+     "drb": 52,
+     "pss": 47,
+     "reb": 46
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Anthony Thompson",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 81,
+   "weight": 215,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Ohio State",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 38,
+     "spd": 54,
+     "jmp": 54,
+     "endu": 21,
+     "ins": 25,
+     "dnk": 43,
+     "ft": 41,
+     "fg": 46,
+     "tp": 42,
+     "oiq": 28,
+     "diq": 22,
+     "drb": 53,
+     "pss": 45,
+     "reb": 41
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Austin Goosby",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 77,
+   "weight": 205,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Texas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 49,
+     "spd": 70,
+     "jmp": 68,
+     "endu": 25,
+     "ins": 25,
+     "dnk": 52,
+     "ft": 41,
+     "fg": 45,
+     "tp": 45,
+     "oiq": 22,
+     "diq": 26,
+     "drb": 47,
+     "pss": 44,
+     "reb": 41
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Luigi Suigo",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 88,
+   "weight": 289,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Villanova",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 81,
+     "stre": 51,
+     "spd": 47,
+     "jmp": 44,
+     "endu": 19,
+     "ins": 42,
+     "dnk": 48,
+     "ft": 20,
+     "fg": 24,
+     "tp": 23,
+     "oiq": 29,
+     "diq": 27,
+     "drb": 45,
+     "pss": 44,
+     "reb": 63
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Hugo Yimga-Moukouri",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 81,
+   "weight": 230,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Nanterre",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 42,
+     "spd": 63,
+     "jmp": 65,
+     "endu": 16,
+     "ins": 25,
+     "dnk": 43,
+     "ft": 32,
+     "fg": 37,
+     "tp": 31,
+     "oiq": 26,
+     "diq": 25,
+     "drb": 44,
+     "pss": 37,
+     "reb": 38
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Cameron Williams",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 84,
+   "weight": 215,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Duke",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 58,
+     "spd": 47,
+     "jmp": 48,
+     "endu": 24,
+     "ins": 51,
+     "dnk": 55,
+     "ft": 31,
+     "fg": 37,
+     "tp": 33,
+     "oiq": 27,
+     "diq": 25,
+     "drb": 40,
+     "pss": 35,
+     "reb": 49
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "JJ Andrews",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 78,
+   "weight": 235,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Arkansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 42,
+     "spd": 63,
+     "jmp": 57,
+     "endu": 23,
+     "ins": 36,
+     "dnk": 50,
+     "ft": 50,
+     "fg": 56,
+     "tp": 48,
+     "oiq": 29,
+     "diq": 26,
+     "drb": 47,
+     "pss": 42,
+     "reb": 45
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Tyler Tanner",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 72,
+   "weight": 181,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Vanderbilt",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 22,
+     "stre": 47,
+     "spd": 74,
+     "jmp": 77,
+     "endu": 33,
+     "ins": 32,
+     "dnk": 35,
+     "ft": 48,
+     "fg": 50,
+     "tp": 42,
+     "oiq": 33,
+     "diq": 30,
+     "drb": 63,
+     "pss": 61,
+     "reb": 42
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Dame Sarr",
+   "tid": -2,
+   "pos": "GF",
+   "hgt": 80,
+   "weight": 200,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Duke",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 43,
+     "spd": 68,
+     "jmp": 68,
+     "endu": 28,
+     "ins": 36,
+     "dnk": 46,
+     "ft": 46,
+     "fg": 43,
+     "tp": 49,
+     "oiq": 26,
+     "diq": 28,
+     "drb": 49,
+     "pss": 36,
+     "reb": 43
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Miikka Muurinen",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 83,
+   "weight": 200,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Arkansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 63,
+     "stre": 45,
+     "spd": 40,
+     "jmp": 42,
+     "endu": 26,
+     "ins": 53,
+     "dnk": 33,
+     "ft": 32,
+     "fg": 37,
+     "tp": 34,
+     "oiq": 33,
+     "diq": 37,
+     "drb": 49,
+     "pss": 44,
+     "reb": 61
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Alex Condon",
+   "tid": -2,
+   "pos": "FC",
+   "hgt": 84,
+   "weight": 236,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Florida",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 56,
+     "spd": 52,
+     "jmp": 55,
+     "endu": 30,
+     "ins": 51,
+     "dnk": 49,
+     "ft": 35,
+     "fg": 36,
+     "tp": 39,
+     "oiq": 26,
+     "diq": 32,
+     "drb": 41,
+     "pss": 40,
+     "reb": 54
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Sayon Keita",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 85,
+   "weight": 205,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "North Carolina",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 70,
+     "stre": 49,
+     "spd": 39,
+     "jmp": 42,
+     "endu": 25,
+     "ins": 47,
+     "dnk": 42,
+     "ft": 34,
+     "fg": 31,
+     "tp": 35,
+     "oiq": 24,
+     "diq": 27,
+     "drb": 35,
+     "pss": 39,
+     "reb": 51
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Christian Collins",
+   "tid": -2,
+   "pos": "F",
+   "hgt": 81,
+   "weight": 200,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "USC",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 43,
+     "spd": 61,
+     "jmp": 57,
+     "endu": 27,
+     "ins": 32,
+     "dnk": 46,
+     "ft": 39,
+     "fg": 35,
+     "tp": 41,
+     "oiq": 23,
+     "diq": 19,
+     "drb": 43,
+     "pss": 35,
+     "reb": 37
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Caleb Gaskins",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 80,
+   "weight": 202,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Miami",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 42,
+     "spd": 43,
+     "jmp": 35,
+     "endu": 21,
+     "ins": 55,
+     "dnk": 39,
+     "ft": 29,
+     "fg": 36,
+     "tp": 28,
+     "oiq": 25,
+     "diq": 38,
+     "drb": 42,
+     "pss": 44,
+     "reb": 51
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "David Mirkovic",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 250,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Illinois",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 50,
+     "spd": 46,
+     "jmp": 45,
+     "endu": 23,
+     "ins": 51,
+     "dnk": 44,
+     "ft": 29,
+     "fg": 31,
+     "tp": 32,
+     "oiq": 35,
+     "diq": 38,
+     "drb": 47,
+     "pss": 49,
+     "reb": 66
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Tounde Yessoufou",
+   "tid": -2,
+   "pos": "GF",
+   "hgt": 78,
+   "weight": 220,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "St. John's",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 43,
+     "spd": 61,
+     "jmp": 58,
+     "endu": 26,
+     "ins": 35,
+     "dnk": 45,
+     "ft": 39,
+     "fg": 33,
+     "tp": 39,
+     "oiq": 32,
+     "diq": 33,
+     "drb": 57,
+     "pss": 45,
+     "reb": 52
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Brandon McCoy",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 76,
+   "weight": 190,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Michigan",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 37,
+     "stre": 38,
+     "spd": 50,
+     "jmp": 50,
+     "endu": 24,
+     "ins": 35,
+     "dnk": 40,
+     "ft": 52,
+     "fg": 66,
+     "tp": 50,
+     "oiq": 29,
+     "diq": 31,
+     "drb": 49,
+     "pss": 44,
+     "reb": 43
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Billy Richmond III",
+   "tid": -2,
+   "pos": "GF",
+   "hgt": 79,
+   "weight": 205,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Arkansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 49,
+     "spd": 67,
+     "jmp": 71,
+     "endu": 20,
+     "ins": 31,
+     "dnk": 47,
+     "ft": 44,
+     "fg": 38,
+     "tp": 37,
+     "oiq": 31,
+     "diq": 21,
+     "drb": 54,
+     "pss": 47,
+     "reb": 44
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Davis Fogle",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 79,
+   "weight": 205,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Gonzaga",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 39,
+     "spd": 57,
+     "jmp": 66,
+     "endu": 28,
+     "ins": 38,
+     "dnk": 43,
+     "ft": 43,
+     "fg": 45,
+     "tp": 45,
+     "oiq": 32,
+     "diq": 31,
+     "drb": 47,
+     "pss": 38,
+     "reb": 40
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Dash Daniels",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 78,
+   "weight": 199,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "South East Melbourne",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 30,
+     "spd": 50,
+     "jmp": 43,
+     "endu": 18,
+     "ins": 36,
+     "dnk": 31,
+     "ft": 50,
+     "fg": 42,
+     "tp": 37,
+     "oiq": 30,
+     "diq": 33,
+     "drb": 54,
+     "pss": 44,
+     "reb": 46
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Trey McKenney",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 76,
+   "weight": 220,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Michigan",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 37,
+     "stre": 40,
+     "spd": 64,
+     "jmp": 62,
+     "endu": 20,
+     "ins": 28,
+     "dnk": 40,
+     "ft": 40,
+     "fg": 44,
+     "tp": 46,
+     "oiq": 26,
+     "diq": 29,
+     "drb": 51,
+     "pss": 48,
+     "reb": 43
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Baba Oladotun",
+   "tid": -2,
+   "pos": "F",
+   "hgt": 82,
+   "weight": 205,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Maryland",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 59,
+     "stre": 43,
+     "spd": 40,
+     "jmp": 39,
+     "endu": 18,
+     "ins": 50,
+     "dnk": 42,
+     "ft": 27,
+     "fg": 25,
+     "tp": 26,
+     "oiq": 21,
+     "diq": 31,
+     "drb": 44,
+     "pss": 43,
+     "reb": 55
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Shelton Henderson",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 78,
+   "weight": 239,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Miami",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 39,
+     "spd": 56,
+     "jmp": 56,
+     "endu": 19,
+     "ins": 32,
+     "dnk": 37,
+     "ft": 44,
+     "fg": 46,
+     "tp": 45,
+     "oiq": 30,
+     "diq": 25,
+     "drb": 50,
+     "pss": 46,
+     "reb": 43
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Michael Ruzic",
+   "tid": -2,
+   "pos": "FC",
+   "hgt": 84,
+   "weight": 240,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "LSU",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 44,
+     "spd": 38,
+     "jmp": 45,
+     "endu": 22,
+     "ins": 50,
+     "dnk": 49,
+     "ft": 26,
+     "fg": 33,
+     "tp": 27,
+     "oiq": 29,
+     "diq": 31,
+     "drb": 48,
+     "pss": 41,
+     "reb": 59
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Jeremy Fears Jr.",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 73,
+   "weight": 190,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Michigan State",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 26,
+     "stre": 52,
+     "spd": 81,
+     "jmp": 78,
+     "endu": 33,
+     "ins": 31,
+     "dnk": 38,
+     "ft": 54,
+     "fg": 53,
+     "tp": 42,
+     "oiq": 28,
+     "diq": 24,
+     "drb": 50,
+     "pss": 45,
+     "reb": 36
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Abdou Toure",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 77,
+   "weight": 193,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Arkansas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 47,
+     "spd": 63,
+     "jmp": 64,
+     "endu": 18,
+     "ins": 24,
+     "dnk": 46,
+     "ft": 34,
+     "fg": 34,
+     "tp": 34,
+     "oiq": 22,
+     "diq": 26,
+     "drb": 46,
+     "pss": 34,
+     "reb": 37
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Matt Able",
+   "tid": -2,
+   "pos": "GF",
+   "hgt": 77,
+   "weight": 200,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "North Carolina",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 43,
+     "spd": 66,
+     "jmp": 63,
+     "endu": 24,
+     "ins": 31,
+     "dnk": 47,
+     "ft": 44,
+     "fg": 44,
+     "tp": 40,
+     "oiq": 23,
+     "diq": 26,
+     "drb": 45,
+     "pss": 37,
+     "reb": 33
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Juke Harris",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 79,
+   "weight": 205,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Tennessee",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 51,
+     "spd": 74,
+     "jmp": 71,
+     "endu": 21,
+     "ins": 28,
+     "dnk": 53,
+     "ft": 42,
+     "fg": 42,
+     "tp": 43,
+     "oiq": 23,
+     "diq": 18,
+     "drb": 43,
+     "pss": 34,
+     "reb": 34
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Miles Sadler",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 75,
+   "weight": 188,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "West Virginia",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 33,
+     "stre": 35,
+     "spd": 69,
+     "jmp": 68,
+     "endu": 20,
+     "ins": 19,
+     "dnk": 24,
+     "ft": 39,
+     "fg": 41,
+     "tp": 39,
+     "oiq": 22,
+     "diq": 20,
+     "drb": 48,
+     "pss": 49,
+     "reb": 37
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Milan Momcilovic",
+   "tid": -2,
+   "pos": "F",
+   "hgt": 81,
+   "weight": 220,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Kentucky",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 37,
+     "spd": 60,
+     "jmp": 66,
+     "endu": 18,
+     "ins": 26,
+     "dnk": 42,
+     "ft": 39,
+     "fg": 41,
+     "tp": 40,
+     "oiq": 27,
+     "diq": 28,
+     "drb": 51,
+     "pss": 43,
+     "reb": 42
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Andrej Stojakovic",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 79,
+   "weight": 205,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Illinois",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 36,
+     "spd": 51,
+     "jmp": 49,
+     "endu": 19,
+     "ins": 36,
+     "dnk": 41,
+     "ft": 35,
+     "fg": 40,
+     "tp": 41,
+     "oiq": 38,
+     "diq": 31,
+     "drb": 57,
+     "pss": 44,
+     "reb": 48
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Rueben Chinyelu",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 82,
+   "weight": 265,
+   "born": {
+    "year": 2004,
+    "loc": ""
+   },
+   "college": "Florida",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 59,
+     "stre": 52,
+     "spd": 51,
+     "jmp": 51,
+     "endu": 21,
+     "ins": 52,
+     "dnk": 55,
+     "ft": 22,
+     "fg": 28,
+     "tp": 33,
+     "oiq": 29,
+     "diq": 33,
+     "drb": 45,
+     "pss": 46,
+     "reb": 62
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Najai Hines",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 84,
+   "weight": 214,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "UConn",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 53,
+     "spd": 41,
+     "jmp": 45,
+     "endu": 21,
+     "ins": 42,
+     "dnk": 41,
+     "ft": 27,
+     "fg": 28,
+     "tp": 22,
+     "oiq": 21,
+     "diq": 27,
+     "drb": 35,
+     "pss": 34,
+     "reb": 52
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Stefan Vaaks",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 79,
+   "weight": 215,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Illinois",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 42,
+     "spd": 60,
+     "jmp": 65,
+     "endu": 18,
+     "ins": 35,
+     "dnk": 49,
+     "ft": 55,
+     "fg": 45,
+     "tp": 46,
+     "oiq": 27,
+     "diq": 28,
+     "drb": 41,
+     "pss": 33,
+     "reb": 33
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Nik Khamenia",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 80,
+   "weight": 220,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "UConn",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 38,
+     "spd": 47,
+     "jmp": 60,
+     "endu": 18,
+     "ins": 29,
+     "dnk": 42,
+     "ft": 44,
+     "fg": 39,
+     "tp": 38,
+     "oiq": 24,
+     "diq": 25,
+     "drb": 47,
+     "pss": 34,
+     "reb": 34
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Joseph Tugler",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 80,
+   "weight": 230,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Houston",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 51,
+     "spd": 45,
+     "jmp": 53,
+     "endu": 25,
+     "ins": 57,
+     "dnk": 55,
+     "ft": 39,
+     "fg": 35,
+     "tp": 38,
+     "oiq": 26,
+     "diq": 29,
+     "drb": 40,
+     "pss": 37,
+     "reb": 52
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Cameron Houindo",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 240,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Cedevita Olimpija",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 47,
+     "spd": 42,
+     "jmp": 45,
+     "endu": 14,
+     "ins": 40,
+     "dnk": 44,
+     "ft": 22,
+     "fg": 22,
+     "tp": 25,
+     "oiq": 22,
+     "diq": 24,
+     "drb": 30,
+     "pss": 39,
+     "reb": 58
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Pryce Sandfort",
+   "tid": -2,
+   "pos": "SF",
+   "hgt": 79,
+   "weight": 218,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Nebraska",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 48,
+     "stre": 38,
+     "spd": 59,
+     "jmp": 56,
+     "endu": 22,
+     "ins": 27,
+     "dnk": 48,
+     "ft": 50,
+     "fg": 42,
+     "tp": 42,
+     "oiq": 26,
+     "diq": 22,
+     "drb": 48,
+     "pss": 43,
+     "reb": 37
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Moustapha Thiam",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 86,
+   "weight": 250,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Michigan",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 74,
+     "stre": 35,
+     "spd": 31,
+     "jmp": 34,
+     "endu": 15,
+     "ins": 42,
+     "dnk": 34,
+     "ft": 27,
+     "fg": 12,
+     "tp": 27,
+     "oiq": 26,
+     "diq": 31,
+     "drb": 42,
+     "pss": 43,
+     "reb": 60
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Cheickh Niang",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 77,
+   "weight": 193,
+   "born": {
+    "year": 2009,
+    "loc": ""
+   },
+   "college": "Trento",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 37,
+     "spd": 52,
+     "jmp": 59,
+     "endu": 19,
+     "ins": 21,
+     "dnk": 41,
+     "ft": 35,
+     "fg": 29,
+     "tp": 33,
+     "oiq": 16,
+     "diq": 15,
+     "drb": 40,
+     "pss": 36,
+     "reb": 33
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Miles Byrd",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 78,
+   "weight": 200,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Providence",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 35,
+     "spd": 61,
+     "jmp": 56,
+     "endu": 16,
+     "ins": 28,
+     "dnk": 39,
+     "ft": 40,
+     "fg": 36,
+     "tp": 36,
+     "oiq": 26,
+     "diq": 25,
+     "drb": 52,
+     "pss": 44,
+     "reb": 44
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Klark Riethauser",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 80,
+   "weight": 200,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Élan Chalon",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 21,
+     "spd": 41,
+     "jmp": 45,
+     "endu": 16,
+     "ins": 26,
+     "dnk": 27,
+     "ft": 39,
+     "fg": 38,
+     "tp": 39,
+     "oiq": 23,
+     "diq": 19,
+     "drb": 41,
+     "pss": 40,
+     "reb": 42
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Matas Vokietaitis",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 84,
+   "weight": 255,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Texas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 47,
+     "spd": 44,
+     "jmp": 31,
+     "endu": 14,
+     "ins": 48,
+     "dnk": 43,
+     "ft": 28,
+     "fg": 33,
+     "tp": 30,
+     "oiq": 22,
+     "diq": 28,
+     "drb": 37,
+     "pss": 35,
+     "reb": 52
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Amare Bynum",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 205,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Ohio State",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 40,
+     "spd": 39,
+     "jmp": 40,
+     "endu": 12,
+     "ins": 42,
+     "dnk": 35,
+     "ft": 19,
+     "fg": 25,
+     "tp": 28,
+     "oiq": 23,
+     "diq": 29,
+     "drb": 32,
+     "pss": 37,
+     "reb": 50
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Flory Bidunga",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 81,
+   "weight": 235,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Louisville",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 51,
+     "spd": 42,
+     "jmp": 39,
+     "endu": 19,
+     "ins": 43,
+     "dnk": 46,
+     "ft": 29,
+     "fg": 25,
+     "tp": 28,
+     "oiq": 18,
+     "diq": 27,
+     "drb": 34,
+     "pss": 27,
+     "reb": 39
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Dylan Mingo",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 77,
+   "weight": 185,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Baylor",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 24,
+     "spd": 47,
+     "jmp": 45,
+     "endu": 13,
+     "ins": 16,
+     "dnk": 19,
+     "ft": 34,
+     "fg": 35,
+     "tp": 33,
+     "oiq": 24,
+     "diq": 14,
+     "drb": 49,
+     "pss": 52,
+     "reb": 32
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Paul McNeil Jr.",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 78,
+   "weight": 190,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "NC State",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 44,
+     "stre": 39,
+     "spd": 55,
+     "jmp": 59,
+     "endu": 13,
+     "ins": 17,
+     "dnk": 38,
+     "ft": 37,
+     "fg": 33,
+     "tp": 37,
+     "oiq": 13,
+     "diq": 22,
+     "drb": 36,
+     "pss": 34,
+     "reb": 30
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Cayden Boozer",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 76,
+   "weight": 195,
+   "born": {
+    "year": 2008,
+    "loc": ""
+   },
+   "college": "Duke",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 37,
+     "stre": 21,
+     "spd": 51,
+     "jmp": 52,
+     "endu": 13,
+     "ins": 16,
+     "dnk": 12,
+     "ft": 24,
+     "fg": 28,
+     "tp": 32,
+     "oiq": 17,
+     "diq": 9,
+     "drb": 46,
+     "pss": 45,
+     "reb": 25
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Neoklis Avdalas",
+   "tid": -2,
+   "pos": "GF",
+   "hgt": 81,
+   "weight": 220,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "North Carolina",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 37,
+     "spd": 45,
+     "jmp": 52,
+     "endu": 14,
+     "ins": 25,
+     "dnk": 36,
+     "ft": 40,
+     "fg": 41,
+     "tp": 37,
+     "oiq": 21,
+     "diq": 17,
+     "drb": 31,
+     "pss": 29,
+     "reb": 38
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Daniel Jacobsen",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 88,
+   "weight": 250,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Purdue",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 81,
+     "stre": 34,
+     "spd": 31,
+     "jmp": 38,
+     "endu": 16,
+     "ins": 42,
+     "dnk": 30,
+     "ft": 26,
+     "fg": 28,
+     "tp": 31,
+     "oiq": 12,
+     "diq": 18,
+     "drb": 33,
+     "pss": 30,
+     "reb": 33
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Eric Reibe",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 205,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "USC",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 56,
+     "stre": 45,
+     "spd": 46,
+     "jmp": 44,
+     "endu": 20,
+     "ins": 37,
+     "dnk": 40,
+     "ft": 32,
+     "fg": 30,
+     "tp": 27,
+     "oiq": 16,
+     "diq": 21,
+     "drb": 30,
+     "pss": 26,
+     "reb": 44
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Johann Grünloh",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 84,
+   "weight": 238,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Virginia",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 67,
+     "stre": 49,
+     "spd": 35,
+     "jmp": 39,
+     "endu": 15,
+     "ins": 48,
+     "dnk": 42,
+     "ft": 30,
+     "fg": 33,
+     "tp": 28,
+     "oiq": 19,
+     "diq": 16,
+     "drb": 30,
+     "pss": 25,
+     "reb": 42
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "David Punch",
+   "tid": -2,
+   "pos": "F",
+   "hgt": 80,
+   "weight": 202,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Texas",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 52,
+     "stre": 38,
+     "spd": 61,
+     "jmp": 58,
+     "endu": 9,
+     "ins": 17,
+     "dnk": 40,
+     "ft": 27,
+     "fg": 29,
+     "tp": 30,
+     "oiq": 8,
+     "diq": 13,
+     "drb": 31,
+     "pss": 27,
+     "reb": 26
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  },
+  {
+   "name": "Tomislav Ivisic",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 85,
+   "weight": 270,
+   "born": {
+    "year": 2004,
+    "loc": ""
+   },
+   "college": "Illinois",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 70,
+     "stre": 44,
+     "spd": 42,
+     "jmp": 48,
+     "endu": 21,
+     "ins": 38,
+     "dnk": 46,
+     "ft": 19,
+     "fg": 22,
+     "tp": 24,
+     "oiq": 20,
+     "diq": 20,
+     "drb": 33,
+     "pss": 31,
+     "reb": 41
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   }
+  }
+ ]
+}
