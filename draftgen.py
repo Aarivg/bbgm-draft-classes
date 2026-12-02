@@ -197,7 +197,7 @@ def main():
         for y in sorted({p["draft"]["year"] for p in players}):
             cls = [p for p in players if p["draft"]["year"] == y]
             with open(out / f"draft-class-{y}.json", "w", encoding="utf-8") as fh:
-                json.dump({"version": 67, "players": cls}, fh, ensure_ascii=False, indent=1)
+                json.dump({"version": 67, "startingSeason": y, "players": cls}, fh, ensure_ascii=False, indent=1)
             print(f"wrote {out / f'draft-class-{y}.json'} ({len(cls)} players)")
         report = None
     else:
