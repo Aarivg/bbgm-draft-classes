@@ -68,7 +68,18 @@ def base_ratings(name, pos, height):
     return r, typ
 
 
-def make_player(row, season):
+HEADSHOTS_CSV = Path(__file__).parent / "data" / "headshots.csv"
+
+
+def load_headshots():
+    """data/headshots.csv: name,draft_year,school,img_url. Blank img_url -> BBGM's generated face."""
+    if not HEADSHOTS_CSV.exists():
+        return {}
+    with open(HEADSHOTS_CSV, encoding="utf-8") as fh:
+        return {norm_key(r["name"]): r["img_url"].strip() for r in csv.DictReader(fh) if r.get("img_url", "").strip()}
+
+
+def make_player(row, season, headshots=None):
     dy = int(row["draft_year"])
     pos = row["pos"] or "F"
     h_est = not row["height_in"]
@@ -102,6 +113,9 @@ def make_player(row, season):
         "ratings": [{"season": dy, **{k: r[k] for k in RATINGS}}],
         "injury": {"type": "Healthy", "gamesRemaining": 0},
     }
+    img = (headshots or {}).get(norm_key(row["name"]))
+    if img:
+        p["imgURL"] = img
     meta = dict(name=row["name"], year=dy, rank=idx + 1, archetype=typ, age=age, target=round(target, 1),
                 value=round(value(r, age), 1), ovr=ovr(r), height_estimated=h_est,
                 rank_estimated=row.get("rank_estimated") == "1", sources=row.get("sources", ""))
@@ -118,12 +132,13 @@ def load_rows(paths):
 
 def build(paths, season):
     players, metas = [], []
+    headshots = load_headshots()
     for row in load_rows(paths):
         if int(row["draft_year"]) < season:
             continue
         if int(row["class_rank"]) > CLASS_SIZE:      # beyond class size BBGM would leave them undrafted anyway
             continue
-        p, m = make_player(row, season)
+        p, m = make_player(row, season, headshots)
         players.append(p); metas.append(m)
     return players, metas
 

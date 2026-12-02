@@ -42,6 +42,12 @@ Add a ranked list to `data/` and a block to `build_prospect_csvs.py` (or hand-wr
 with `class_rank,name,draft_year,pos,height_in,weight,born_year,school`). Rankings 3+ years out are shrunk toward
 the class mean automatically (`CONF_BY_HORIZON` in `draftgen.py`).
 
+## Headshots
+Fill in `img_url` in `data/headshots.csv` (college and international prospects are pre-listed) with a direct image
+link, e.g. from the player's school roster page or ESPN profile. The next build writes it to the player's `imgURL`, which
+BBGM shows as the player photo; blank rows keep BBGM's generated face. Matching is by name, so links survive
+every weekly rebuild.
+
 ## Knobs
 | setting | file | default |
 |---|---|---|
