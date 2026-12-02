@@ -15,7 +15,10 @@ jobs:
       - name: Rebuild ordered prospect CSVs from the ranking lists in data/
         run: python build_prospect_csvs.py
       - name: Standalone draft-class files (import via Draft Scouting > Customize)
-        run: python draftgen.py classes --season 2027 --out out/classes prospects/draft_*.csv
+        run: |
+          python draftgen.py classes --season 2027 --out out/classes prospects/draft_*.csv
+          python check_import.py out/classes/draft-class-20*.json | tee /tmp/check.txt
+          if grep -q "import 0/" /tmp/check.txt; then echo "A class file would import zero players"; exit 1; fi
       - name: Refresh the downloads/ folder linked from the README
         run: |
           mkdir -p downloads
