@@ -2,6 +2,7 @@
 
 ## ⬇️ Download
 **[Download all four classes (zip)](https://github.com/AarivG/bbgm-draft-classes/raw/main/downloads/bbgm-draft-classes-2027-2030.zip)**: one click, then unzip.
+The class files include player photo URLs where verified images are available. Basketball GM loads the photos from those URLs; the image files are not embedded in the zip.
 
 Or grab one year (open the link, then click the **Download raw file** button, top right of the file view):
 [2027](https://github.com/AarivG/bbgm-draft-classes/blob/main/downloads/draft-class-2027.json) ·
