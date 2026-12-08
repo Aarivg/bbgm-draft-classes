@@ -2181,6 +2181,50 @@
     "type": "Healthy",
     "gamesRemaining": 0
    }
+  },
+  {
+   "name": "Favour Ibe",
+   "tid": -2,
+   "pos": "C",
+   "hgt": 85,
+   "weight": 248,
+   "born": {
+    "year": 2006,
+    "loc": ""
+   },
+   "college": "Virginia",
+   "draft": {
+    "year": 2030,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2030,
+     "hgt": 70,
+     "stre": 56,
+     "spd": 53,
+     "jmp": 54,
+     "endu": 30,
+     "ins": 52,
+     "dnk": 54,
+     "ft": 28,
+     "fg": 34,
+     "tp": 34,
+     "oiq": 28,
+     "diq": 27,
+     "drb": 37,
+     "pss": 41,
+     "reb": 55
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   },
+   "imgURL": "https://storage.googleapis.com/virginiasports-com-prod/2026/10/06/Qs3JJCsfz2ckUFRBfpEU871EqLlea4jg3th3gNpT.jpg"
   }
  ]
 }

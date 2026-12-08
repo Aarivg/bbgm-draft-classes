@@ -99,6 +99,23 @@ def build():
                                 pos=pos, height_in=inches(hgt), weight=wt, born_year=2009, school=school,
                                 rank_estimated=1))
 
+    # Featured Virginia players requested for the downloadable classes. The 2027 export includes only
+    # the first 70 prospects, so Sam Lewis needs an estimated slot to appear alongside Johann Grünloh.
+    for row in years[2027]:
+        if key(row["name"]) == key("Sam Lewis"):
+            row.update(order_score=62, sources=row["sources"] + ";uva_featured", rank_estimated=1)
+            break
+    else:
+        raise ValueError("Sam Lewis is missing from the 2027 source boards")
+    for year, name, pos, height, weight, born, score in (
+        (2027, "Chance Mallory", "PG", 70, 170, 2007, 61),
+        (2029, "Silas Barksdale", "PF", 81, 232, 2007, 76),
+        (2030, "Favour Ibe", "C", 85, 248, 2006, 76),
+    ):
+        years[year].append(dict(name=name, draft_year=year, order_score=score,
+                                sources="uva_roster_feature", pos=pos, height_in=height, weight=weight,
+                                born_year=born, school="Virginia", rank_estimated=1))
+
     OUT.mkdir(exist_ok=True)
     for y, rows in sorted(years.items()):
         seen, uniq = set(), []

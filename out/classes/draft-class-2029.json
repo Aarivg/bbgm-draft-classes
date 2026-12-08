@@ -2195,6 +2195,50 @@
     "gamesRemaining": 0
    },
    "imgURL": "https://on3static.com/uploads/assets/154/442/442154.png"
+  },
+  {
+   "name": "Silas Barksdale",
+   "tid": -2,
+   "pos": "PF",
+   "hgt": 81,
+   "weight": 232,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Virginia",
+   "draft": {
+    "year": 2029,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2029,
+     "hgt": 56,
+     "stre": 43,
+     "spd": 44,
+     "jmp": 47,
+     "endu": 18,
+     "ins": 42,
+     "dnk": 44,
+     "ft": 33,
+     "fg": 32,
+     "tp": 34,
+     "oiq": 32,
+     "diq": 33,
+     "drb": 51,
+     "pss": 54,
+     "reb": 65
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   },
+   "imgURL": "https://storage.googleapis.com/virginiasports-com-prod/2026/10/06/aCmK79gvprAE4HDpzCJBfeseVqxmq8ZRzL60dOQu.jpg"
   }
  ]
 }

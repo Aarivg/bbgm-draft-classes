@@ -2819,6 +2819,50 @@
    "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5041937.png"
   },
   {
+   "name": "Chance Mallory",
+   "tid": -2,
+   "pos": "PG",
+   "hgt": 70,
+   "weight": 170,
+   "born": {
+    "year": 2007,
+    "loc": ""
+   },
+   "college": "Virginia",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 15,
+     "stre": 30,
+     "spd": 69,
+     "jmp": 61,
+     "endu": 15,
+     "ins": 19,
+     "dnk": 21,
+     "ft": 38,
+     "fg": 37,
+     "tp": 47,
+     "oiq": 18,
+     "diq": 15,
+     "drb": 50,
+     "pss": 46,
+     "reb": 24
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   },
+   "imgURL": "https://storage.googleapis.com/virginiasports-com-prod/2026/10/06/wOUH2HQTKJea3G1MPmaF1LCfVlNqYaZ8TxckB59r.jpg"
+  },
+  {
    "name": "Neoklis Avdalas",
    "tid": -2,
    "pos": "GF",
@@ -2951,6 +2995,50 @@
    "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5152763.png"
   },
   {
+   "name": "Sam Lewis",
+   "tid": -2,
+   "pos": "SG",
+   "hgt": 77,
+   "weight": 193,
+   "born": {
+    "year": 2005,
+    "loc": ""
+   },
+   "college": "Virginia",
+   "draft": {
+    "year": 2027,
+    "round": 0,
+    "pick": 0,
+    "tid": -1,
+    "originalTid": -1
+   },
+   "ratings": [
+    {
+     "season": 2027,
+     "hgt": 41,
+     "stre": 35,
+     "spd": 51,
+     "jmp": 56,
+     "endu": 18,
+     "ins": 27,
+     "dnk": 36,
+     "ft": 49,
+     "fg": 40,
+     "tp": 45,
+     "oiq": 18,
+     "diq": 25,
+     "drb": 44,
+     "pss": 34,
+     "reb": 32
+    }
+   ],
+   "injury": {
+    "type": "Healthy",
+    "gamesRemaining": 0
+   },
+   "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5176232.png"
+  },
+  {
    "name": "Johann Grünloh",
    "tid": -2,
    "pos": "C",
@@ -2993,94 +3081,6 @@
     "gamesRemaining": 0
    },
    "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5311844.png"
-  },
-  {
-   "name": "David Punch",
-   "tid": -2,
-   "pos": "F",
-   "hgt": 80,
-   "weight": 202,
-   "born": {
-    "year": 2007,
-    "loc": ""
-   },
-   "college": "Texas",
-   "draft": {
-    "year": 2027,
-    "round": 0,
-    "pick": 0,
-    "tid": -1,
-    "originalTid": -1
-   },
-   "ratings": [
-    {
-     "season": 2027,
-     "hgt": 52,
-     "stre": 38,
-     "spd": 61,
-     "jmp": 58,
-     "endu": 9,
-     "ins": 17,
-     "dnk": 40,
-     "ft": 27,
-     "fg": 29,
-     "tp": 30,
-     "oiq": 8,
-     "diq": 13,
-     "drb": 31,
-     "pss": 27,
-     "reb": 26
-    }
-   ],
-   "injury": {
-    "type": "Healthy",
-    "gamesRemaining": 0
-   },
-   "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5164368.png"
-  },
-  {
-   "name": "Tomislav Ivisic",
-   "tid": -2,
-   "pos": "C",
-   "hgt": 85,
-   "weight": 270,
-   "born": {
-    "year": 2004,
-    "loc": ""
-   },
-   "college": "Illinois",
-   "draft": {
-    "year": 2027,
-    "round": 0,
-    "pick": 0,
-    "tid": -1,
-    "originalTid": -1
-   },
-   "ratings": [
-    {
-     "season": 2027,
-     "hgt": 70,
-     "stre": 44,
-     "spd": 42,
-     "jmp": 48,
-     "endu": 21,
-     "ins": 38,
-     "dnk": 46,
-     "ft": 19,
-     "fg": 22,
-     "tp": 24,
-     "oiq": 20,
-     "diq": 20,
-     "drb": 33,
-     "pss": 31,
-     "reb": 41
-    }
-   ],
-   "injury": {
-    "type": "Healthy",
-    "gamesRemaining": 0
-   },
-   "imgURL": "https://a.espncdn.com/i/headshots/mens-college-basketball/players/full/5214642.png"
   }
  ]
 }

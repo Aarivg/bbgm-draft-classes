@@ -63,47 +63,48 @@ class_rank,name,draft_year,pos,height_in,weight,born_year,school,sources,order_s
 62,Dylan Mingo,2027,PG,77,185,2007,Baylor,espn#91;tank#26,58.5,0
 63,Paul McNeil Jr.,2027,SG,78,190,2006,NC State,espn#60;tank#58,59.0,0
 64,Cayden Boozer,2027,PG,76,195,2008,Duke,espn#64;tank#57,60.5,0
-65,Neoklis Avdalas,2027,GF,81,220,2006,North Carolina,espn#67;tank#56,61.5,0
-66,Daniel Jacobsen,2027,C,88,250,2006,Purdue,espn#68;tank#55,61.5,0
-67,Eric Reibe,2027,PF,,,2006,USC,espn#54,62.0,0
-68,Johann Grünloh,2027,C,84,238,2006,Virginia,espn#63;tank#64,63.5,0
-69,David Punch,2027,F,,,2007,Texas,espn#61,69.0,0
-70,Tomislav Ivisic,2027,C,85,270,2004,Illinois,espn#80;tank#60,70.0,0
-71,Coen Carr,2027,F,78,230,2005,Michigan State,tank#62,70.0,0
-72,Ian Jackson,2027,SG,77,200,2006,St. John's,tank#63,71.0,0
-73,Zvonimir Ivisic,2027,C,86,250,2004,Illinois,espn#81;tank#65,73.0,0
-74,John Blackwell,2027,SG,,,2005,Duke,espn#66,74.0,0
-75,Karter Knox,2027,SF,78,220,2006,Louisville,tank#66,74.0,0
-76,KJ Lewis,2027,SG,76,210,2005,USC,espn#79;tank#70,74.5,0
-77,Elliot Cadeau,2027,PG,73,180,2005,Michigan,espn#85;tank#67,76.0,0
-78,Xavier Booker,2027,PF,83,245,2005,UCLA,tank#68,76.0,0
-79,Massamba Diop,2027,C,,,2005,Gonzaga,espn#69,77.0,0
-80,Magoon Gwath,2027,C,84,221,2006,DePaul,tank#69,77.0,0
-81,Jacob Cofie,2027,PF,,,2006,USC,espn#70,78.0,0
-82,JT Toppin,2027,PF,81,230,2006,Texas Tech,espn#96;tank#61,78.5,0
-83,Xavier Edmonds,2027,PF,,,2004,TCU,espn#71,79.0,0
-84,Mackenzie Mgbako,2027,SF,81,220,2005,Texas A&M,tank#71,79.0,0
-85,Tahaad Pettiford,2027,PG,74,180,2006,Auburn,espn#86;tank#73,79.5,0
-86,Nolan Winter,2027,PF,,,2005,Wisconsin,espn#72,80.0,0
-87,Jaden Toombs,2027,C,,,2008,SMU,espn#73,81.0,0
-88,Sam Lewis,2027,SG,,,2005,Virginia,espn#74,82.0,0
-89,Kanaan Carlyle,2027,G,75,182,2005,Florida Atlantic,tank#74,82.0,0
-90,Collin Chandler,2027,SG,,,2004,BYU,espn#75,83.0,0
-91,Pavle Backo,2027,C,83,262,2008,OKK Beograd,espn#94;tank#72,83.0,0
-92,Jayden Ross,2027,SG,,,2005,UConn,espn#76,84.0,0
-93,Mouhamed Faye,2027,C,82,220,2005,Paris Basket,espn#93;tank#75,84.0,0
-94,Dillan Shaw,2027,SG,,,2006,Arizona State,espn#77,85.0,0
-95,Bryson Tiller,2027,PF,,,2006,Missouri,espn#78,86.0,0
-96,Kwame Evans Jr.,2027,PF,82,220,2005,Villanova,espn#99;tank#76,87.5,0
-97,Pharrel Payne,2027,C,,,2005,Maryland,espn#82,90.0,0
-98,Tre Singleton,2027,SF,,,2007,Iowa State,espn#83,91.0,0
-99,Jalen Haralson,2027,SF,,,2007,Tennessee,espn#84,92.0,0
-100,Amani Hansberry,2027,PF,,,2005,Virginia Tech,espn#87,95.0,0
-101,Robert Wright III,2027,PG,,,2006,BYU,espn#88,96.0,0
-102,Nigel James Jr.,2027,PG,,,2006,Marquette,espn#89,97.0,0
-103,Kanon Catchings,2027,SF,,,2006,Georgia,espn#90,98.0,0
-104,Braden Huff,2027,PF,,,2004,Gonzaga,espn#92,100.0,0
-105,Marc-Owen Fodzo Dada,2027,PG,,,2007,ASVEL,espn#95,103.0,0
-106,Aiden Tobiason,2027,SG,,,2006,Syracuse,espn#97,105.0,0
-107,Mason Falslev,2027,G,,,2002,Utah State,espn#98,106.0,0
-108,Paulius Murauskas,2027,PF,,,2004,Arizona State,espn#100,108.0,0
+65,Chance Mallory,2027,PG,70,170,2007,Virginia,uva_roster_feature,61,1
+66,Neoklis Avdalas,2027,GF,81,220,2006,North Carolina,espn#67;tank#56,61.5,0
+67,Daniel Jacobsen,2027,C,88,250,2006,Purdue,espn#68;tank#55,61.5,0
+68,Eric Reibe,2027,PF,,,2006,USC,espn#54,62.0,0
+69,Sam Lewis,2027,SG,,,2005,Virginia,espn#74;uva_featured,62,1
+70,Johann Grünloh,2027,C,84,238,2006,Virginia,espn#63;tank#64,63.5,0
+71,David Punch,2027,F,,,2007,Texas,espn#61,69.0,0
+72,Tomislav Ivisic,2027,C,85,270,2004,Illinois,espn#80;tank#60,70.0,0
+73,Coen Carr,2027,F,78,230,2005,Michigan State,tank#62,70.0,0
+74,Ian Jackson,2027,SG,77,200,2006,St. John's,tank#63,71.0,0
+75,Zvonimir Ivisic,2027,C,86,250,2004,Illinois,espn#81;tank#65,73.0,0
+76,John Blackwell,2027,SG,,,2005,Duke,espn#66,74.0,0
+77,Karter Knox,2027,SF,78,220,2006,Louisville,tank#66,74.0,0
+78,KJ Lewis,2027,SG,76,210,2005,USC,espn#79;tank#70,74.5,0
+79,Elliot Cadeau,2027,PG,73,180,2005,Michigan,espn#85;tank#67,76.0,0
+80,Xavier Booker,2027,PF,83,245,2005,UCLA,tank#68,76.0,0
+81,Massamba Diop,2027,C,,,2005,Gonzaga,espn#69,77.0,0
+82,Magoon Gwath,2027,C,84,221,2006,DePaul,tank#69,77.0,0
+83,Jacob Cofie,2027,PF,,,2006,USC,espn#70,78.0,0
+84,JT Toppin,2027,PF,81,230,2006,Texas Tech,espn#96;tank#61,78.5,0
+85,Xavier Edmonds,2027,PF,,,2004,TCU,espn#71,79.0,0
+86,Mackenzie Mgbako,2027,SF,81,220,2005,Texas A&M,tank#71,79.0,0
+87,Tahaad Pettiford,2027,PG,74,180,2006,Auburn,espn#86;tank#73,79.5,0
+88,Nolan Winter,2027,PF,,,2005,Wisconsin,espn#72,80.0,0
+89,Jaden Toombs,2027,C,,,2008,SMU,espn#73,81.0,0
+90,Kanaan Carlyle,2027,G,75,182,2005,Florida Atlantic,tank#74,82.0,0
+91,Collin Chandler,2027,SG,,,2004,BYU,espn#75,83.0,0
+92,Pavle Backo,2027,C,83,262,2008,OKK Beograd,espn#94;tank#72,83.0,0
+93,Jayden Ross,2027,SG,,,2005,UConn,espn#76,84.0,0
+94,Mouhamed Faye,2027,C,82,220,2005,Paris Basket,espn#93;tank#75,84.0,0
+95,Dillan Shaw,2027,SG,,,2006,Arizona State,espn#77,85.0,0
+96,Bryson Tiller,2027,PF,,,2006,Missouri,espn#78,86.0,0
+97,Kwame Evans Jr.,2027,PF,82,220,2005,Villanova,espn#99;tank#76,87.5,0
+98,Pharrel Payne,2027,C,,,2005,Maryland,espn#82,90.0,0
+99,Tre Singleton,2027,SF,,,2007,Iowa State,espn#83,91.0,0
+100,Jalen Haralson,2027,SF,,,2007,Tennessee,espn#84,92.0,0
+101,Amani Hansberry,2027,PF,,,2005,Virginia Tech,espn#87,95.0,0
+102,Robert Wright III,2027,PG,,,2006,BYU,espn#88,96.0,0
+103,Nigel James Jr.,2027,PG,,,2006,Marquette,espn#89,97.0,0
+104,Kanon Catchings,2027,SF,,,2006,Georgia,espn#90,98.0,0
+105,Braden Huff,2027,PF,,,2004,Gonzaga,espn#92,100.0,0
+106,Marc-Owen Fodzo Dada,2027,PG,,,2007,ASVEL,espn#95,103.0,0
+107,Aiden Tobiason,2027,SG,,,2006,Syracuse,espn#97,105.0,0
+108,Mason Falslev,2027,G,,,2002,Utah State,espn#98,106.0,0
+109,Paulius Murauskas,2027,PF,,,2004,Arizona State,espn#100,108.0,0

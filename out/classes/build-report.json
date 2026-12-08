@@ -833,9 +833,22 @@
    "sources": "espn#64;tank#57"
   },
   {
-   "name": "Neoklis Avdalas",
+   "name": "Chance Mallory",
    "year": 2027,
    "rank": 65,
+   "archetype": "point",
+   "age": 20,
+   "target": 36.6,
+   "value": 36.3,
+   "ovr": 22,
+   "height_estimated": false,
+   "rank_estimated": true,
+   "sources": "uva_roster_feature"
+  },
+  {
+   "name": "Neoklis Avdalas",
+   "year": 2027,
+   "rank": 66,
    "archetype": "wing",
    "age": 21,
    "target": 36.6,
@@ -848,7 +861,7 @@
   {
    "name": "Daniel Jacobsen",
    "year": 2027,
-   "rank": 66,
+   "rank": 67,
    "archetype": "big",
    "age": 21,
    "target": 36.6,
@@ -861,7 +874,7 @@
   {
    "name": "Eric Reibe",
    "year": 2027,
-   "rank": 67,
+   "rank": 68,
    "archetype": "big",
    "age": 21,
    "target": 36.6,
@@ -872,9 +885,22 @@
    "sources": "espn#54"
   },
   {
+   "name": "Sam Lewis",
+   "year": 2027,
+   "rank": 69,
+   "archetype": "wing",
+   "age": 22,
+   "target": 36.6,
+   "value": 36.9,
+   "ovr": 27,
+   "height_estimated": true,
+   "rank_estimated": true,
+   "sources": "espn#74;uva_featured"
+  },
+  {
    "name": "Johann Grünloh",
    "year": 2027,
-   "rank": 68,
+   "rank": 70,
    "archetype": "big",
    "age": 21,
    "target": 36.6,
@@ -883,32 +909,6 @@
    "height_estimated": false,
    "rank_estimated": false,
    "sources": "espn#63;tank#64"
-  },
-  {
-   "name": "David Punch",
-   "year": 2027,
-   "rank": 69,
-   "archetype": "wing",
-   "age": 20,
-   "target": 36.6,
-   "value": 36.3,
-   "ovr": 22,
-   "height_estimated": true,
-   "rank_estimated": false,
-   "sources": "espn#61"
-  },
-  {
-   "name": "Tomislav Ivisic",
-   "year": 2027,
-   "rank": 70,
-   "archetype": "big",
-   "age": 23,
-   "target": 36.6,
-   "value": 36.6,
-   "ovr": 29,
-   "height_estimated": false,
-   "rank_estimated": false,
-   "sources": "espn#80;tank#60"
   },
   {
    "name": "Beckham Black",
@@ -2250,6 +2250,19 @@
    "sources": "247_hs2028#50"
   },
   {
+   "name": "Silas Barksdale",
+   "year": 2029,
+   "rank": 51,
+   "archetype": "big",
+   "age": 22,
+   "target": 45.6,
+   "value": 45.0,
+   "ovr": 36,
+   "height_estimated": false,
+   "rank_estimated": true,
+   "sources": "uva_roster_feature"
+  },
+  {
    "name": "JJ Crawford",
    "year": 2030,
    "rank": 1,
@@ -2898,6 +2911,19 @@
    "height_estimated": false,
    "rank_estimated": false,
    "sources": "ngs_hs2029#50"
+  },
+  {
+   "name": "Favour Ibe",
+   "year": 2030,
+   "rank": 51,
+   "archetype": "big",
+   "age": 24,
+   "target": 46.2,
+   "value": 45.3,
+   "ovr": 41,
+   "height_estimated": false,
+   "rank_estimated": true,
+   "sources": "uva_roster_feature"
   }
  ],
  "merge": null
